@@ -1,0 +1,5 @@
+name: "video-generation"
+title: "Video Generation"
+description: "Make videos despite the built-in video tool being region-blocked for this account, by routing through Dreamina, Google Flow, Wan2GP on Kaggle, HeyGen, or ffmpeg assembly, with verification for every clip."
+category: "Work and knowledge"
+include_in_prompt: true
