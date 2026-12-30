@@ -19,3 +19,5 @@ jobs:
           assert len(skills)>=30
           assert pathlib.Path('README.md').stat().st_size>0
           PY
+      - name: Repository smoke check
+        run: python3 tests/smoke.py
