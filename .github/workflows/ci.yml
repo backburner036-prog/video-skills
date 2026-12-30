@@ -1,0 +1,21 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Skill inventory check
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          skills=list(pathlib.Path('.').glob('*/SKILL.md'))
+          print(len(skills),'skills')
+          assert len(skills)>=30
+          assert pathlib.Path('README.md').stat().st_size>0
+          PY
