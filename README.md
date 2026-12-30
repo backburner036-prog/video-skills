@@ -1,5 +1,8 @@
 # Video Skills — 38 Video Skills for Muse
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 A collection of 38 video skills installed in Muse BOT: video creation, video-to-prompt breakdown, video editing, Shorts/viral, animation/rendering, and ffmpeg. Each folder is one skill (a `SKILL.md` file plus its supporting files).
 
 ## Skill list (38)
