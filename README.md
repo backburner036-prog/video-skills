@@ -37,3 +37,5 @@ A collection of 38 video skills installed in Muse BOT: video creation, video-to-
 Copy the skill folder you want into `~/workspace/custom-skills/` (or your Muse skills location), then read its `SKILL.md`. Each skill works standalone.
 
 Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+**Docs:** [Development guide](docs/DEVELOPMENT.md)
